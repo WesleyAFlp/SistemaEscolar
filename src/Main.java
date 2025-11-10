@@ -6,9 +6,9 @@ public class Main {
         aluno1.calcularMedia();
         aluno1.exibirInformacoes();
         if (aluno1.getNota1() > 0 || aluno1.getNota2() > 0 || aluno1.getMedia() > 0){
-            aluno1.getNota1();
-            aluno1.getNota2();
-            aluno1.getMedia();
+            System.out.println("Nota 1: " + aluno1.getNota1());
+            System.out.println("Nota 2: " + aluno1.getNota2());
+            System.out.println("Média: " + aluno1.getMedia());
         }
         aluno1.cancelarMatricula();
         aluno1.cadastrarNotas(5.6, 8.8);
